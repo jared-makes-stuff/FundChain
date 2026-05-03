@@ -1,0 +1,155 @@
+.card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  cursor: pointer;
+  transition:
+    border-color 0.2s,
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+
+.card:hover {
+  border-color: var(--border2);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* colour banner at top */
+.banner {
+  height: 5px;
+}
+.active {
+  background: linear-gradient(90deg, var(--blue), var(--green));
+}
+.successful {
+  background: linear-gradient(90deg, var(--green), var(--blue));
+}
+.failed {
+  background: linear-gradient(90deg, var(--red), #f97316);
+}
+.appealed {
+  background: linear-gradient(90deg, var(--amber), var(--red));
+}
+.refunded {
+  background: linear-gradient(90deg, var(--purple), var(--blue));
+}
+.withdrawn {
+  background: var(--bg4);
+}
+
+.body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.meta {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.3;
+}
+
+.creator {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text3);
+}
+
+.amounts {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.raised {
+  font-family: var(--font-mono);
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--text);
+}
+.raised span {
+  font-size: 11px;
+  color: var(--text3);
+}
+
+.goal {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text3);
+}
+
+.track {
+  height: 6px;
+  background: var(--bg4);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--blue), var(--green));
+  transition: width 0.4s;
+}
+.fillFailed {
+  background: linear-gradient(90deg, var(--red), #f97316);
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
+
+.deadline {
+  font-size: 12px;
+  color: var(--text3);
+}
+.deadline strong {
+  color: var(--text2);
+}
+
+.pctLabel {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text3);
+}
+.pctFailed {
+  color: var(--red);
+}
+
+.myContrib {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  background: var(--green-dim);
+  border: 1px solid rgba(16, 185, 129, 0.2);
+  border-radius: 6px;
+  font-size: 13px;
+  color: var(--text2);
+}
+.myContribVal {
+  font-family: var(--font-mono);
+  color: var(--green);
+  font-weight: 500;
+}

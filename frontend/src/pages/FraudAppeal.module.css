@@ -1,0 +1,260 @@
+.page {
+  padding-top: 64px;
+  max-width: 760px;
+  margin: 0 auto;
+  padding-left: 24px;
+  padding-right: 24px;
+  padding-bottom: 80px;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--text3);
+  margin: 32px 0 20px;
+}
+.crumbLink {
+  cursor: pointer;
+  color: var(--text2);
+}
+.crumbLink:hover {
+  color: var(--blue);
+}
+
+.titleRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.title {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 800;
+}
+
+/* Demo switcher */
+.demoSwitcher {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+.demoLabel {
+  font-size: 12px;
+  color: var(--text3);
+}
+.demoBtn {
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text2);
+  cursor: pointer;
+  font-family: var(--font-sans);
+  transition: all 0.15s;
+}
+.demoBtn:hover {
+  border-color: var(--border2);
+  color: var(--text);
+}
+.demoBtnActive {
+  background: var(--bg4);
+  border-color: var(--border2);
+  color: var(--text);
+}
+
+/* Card */
+.card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cardTitle {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.explainBox {
+  font-size: 14px;
+  color: var(--text2);
+  line-height: 1.6;
+  padding: 14px 16px;
+  background: var(--amber-dim);
+  border: 1px solid rgba(245, 158, 11, 0.2);
+  border-radius: var(--radius);
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Appeal meta */
+.appealMeta {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.metaItem {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.metaLabel {
+  font-size: 10px;
+  color: var(--text3);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.metaVal {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--text2);
+}
+.amber {
+  color: var(--amber) !important;
+}
+
+/* Vote bar */
+.voteBarSection {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.voteBarLabels {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+.fraudLabel {
+  color: var(--red);
+}
+.validLabel {
+  color: var(--green);
+}
+
+.voteBarTrack {
+  height: 12px;
+  background: var(--bg4);
+  border-radius: 999px;
+  overflow: hidden;
+  display: flex;
+}
+.fraudFill {
+  height: 100%;
+  background: var(--red);
+  transition: width 0.4s;
+}
+.validFill {
+  height: 100%;
+  background: var(--green);
+  transition: width 0.4s;
+}
+.voteBarSub {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+}
+
+/* Vote buttons */
+.voteBtns {
+  display: flex;
+  gap: 12px;
+}
+
+.alreadyVoted {
+  padding: 12px 16px;
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 13px;
+  text-align: center;
+  color: var(--text2);
+}
+
+.divider {
+  height: 1px;
+  background: var(--border);
+}
+
+.sectionLabel {
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text3);
+  margin-bottom: 4px;
+}
+
+/* Resolved */
+.resolvedBanner {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 24px;
+  border-radius: var(--radius-lg);
+  margin-bottom: 20px;
+}
+.bannerFraud {
+  background: var(--red-dim);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+}
+.bannerClear {
+  background: var(--green-dim);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+.resolvedIcon {
+  font-size: 30px;
+}
+.resolvedTitle {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+.resolvedSub {
+  font-size: 13px;
+  color: var(--text2);
+  line-height: 1.5;
+}
+
+.claimBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.claimRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+}
+.claimLabel {
+  color: var(--text2);
+}
+.claimVal {
+  font-family: var(--font-mono);
+  font-weight: 500;
+}
+.green {
+  color: var(--green) !important;
+}
+
+.lostBox {
+  text-align: center;
+  padding: 14px;
+  font-size: 13px;
+  color: var(--text3);
+}

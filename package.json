@@ -1,0 +1,49 @@
+{
+  "name": "fundchain",
+  "version": "1.0.0",
+  "description": "Upgradeable Ethereum crowdfunding contracts with fraud appeals, refunds, demos, tests, and a Vite frontend.",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "frontend:dev": "npm --prefix frontend run dev",
+    "frontend:build": "npm --prefix frontend run build",
+    "demo:stage1": "hardhat run demo/01_deploy_and_register.mjs",
+    "demo:stage2": "hardhat run demo/02_create_campaign_and_fund.mjs",
+    "demo:stage3": "hardhat run demo/03_fraud_appeal_and_auto_refund.mjs",
+    "demo:stage4": "hardhat run demo/04_admin_controls.mjs",
+    "demo:stage5": "hardhat run demo/05_refund_paths.mjs",
+    "demo:stage6": "hardhat run demo/06_batch_refund_stress.mjs",
+    "demo:stage7": "hardhat run demo/07_not_fraud_branch.mjs",
+    "demo:stage8": "hardhat run demo/08_uups_upgrade_demo.mjs",
+    "demo:stage9": "hardhat run demo/09_clone_isolation.mjs",
+    "demo:stage10": "hardhat run demo/10_security_revert_showcase.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jared0024/FundChain.git"
+  },
+  "keywords": [
+    "ethereum",
+    "solidity",
+    "hardhat",
+    "crowdfunding",
+    "uups",
+    "defi"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Jared0024/FundChain/issues"
+  },
+  "homepage": "https://github.com/Jared0024/FundChain#readme",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^3.1.0",
+    "@openzeppelin/contracts": "^5.6.1",
+    "@openzeppelin/contracts-upgradeable": "^5.6.1",
+    "@openzeppelin/hardhat-upgrades": "^3.9.1",
+    "chai": "^4.5.0",
+    "ethers": "^6.16.0",
+    "hardhat": "^2.28.6"
+  },
+  "type": "module"
+}
