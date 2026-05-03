@@ -7,6 +7,7 @@ FundChain is an Ethereum crowdfunding system with upgradeable control-plane cont
 - [Shawn Tan](https://github.com/shawntan0301)
 - [Spencer Lian](https://github.com/Spencer1124lian)
 - [Michael Coom](https://github.com/Michaelcoom)
+- [Jared Tan](https://github.com/jared-makes-stuff)
 
 ## What It Includes
 
